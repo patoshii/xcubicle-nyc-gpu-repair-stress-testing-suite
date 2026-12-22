@@ -1,6 +1,6 @@
 # XCUBICLE GPU Stress Testing Suite (v1.0)
 
-Built by **XCUBICLE**, an NYC-based GPU repair shop, this all-in-one stress testing suite is designed to validate graphics cards after hardware repairs. It pushes GPUs across core power draw, VRAM integrity, ray tracing, and LLM inference stability—all orchestrated from a single script.
+Built by **XCUBICLE** (https://g.page/xcubicle), an NYC-based GPU repair shop, this all-in-one stress testing suite is designed to validate graphics cards after hardware repairs. It pushes GPUs across core power draw, VRAM integrity, ray tracing, and LLM inference stability—all orchestrated from a single script.
 
 ## Overview
 
