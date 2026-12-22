@@ -24,6 +24,9 @@ When a card comes off the repair bench, it needs more than a quick boot test. Th
 2. chmod +x run_xcubicle_gpu_testing.sh
 3. ./run_xcubicle_gpu_testing.sh
 
+![App Screenshot](1.jpg)
+![App Screenshot](2.jpg)
+
 ---
 
 Copyright 2026 XCUBICLE
